@@ -17,7 +17,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Check dependency configuration syntax
-        run: ruby -ryaml -e 'ARGV.each { |file| YAML.parse_file(file) or abort("Invalid YAML: #{file}") }' templates/*/dependabot.yml
+        run: |
+          ruby -ryaml -e 'ARGV.each { |file| YAML.parse_file(file) or abort("Invalid YAML: #{file}") }' templates/*/dependabot.yml
       - name: Verify workflow syntax
         shell: bash
         run: |
