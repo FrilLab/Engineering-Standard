@@ -34,3 +34,11 @@ Require the stable build/test, dependency review and secret-scan job names after
 - Document hosting or plan limitations and equivalent controls before launch. For a private GitHub Free repository, use an independently reviewed external deployment path with scoped credentials if GitHub environment controls are unavailable.
 
 See the [Security Operations runbook](operations/security.md) and GitHub's documentation on [security and analysis settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-security-and-analysis-settings-for-your-repository), [deployment environments](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments), and [immutable releases](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases).
+
+## Detailed standards
+
+- [Security](standards/SECURITY.md)
+- [CI/CD](standards/CI-CD.md)
+- [Release](standards/RELEASE.md)
+- [Open source](standards/OPEN-SOURCE.md)
+- [Owner-operated settings rollout](operations/settings-rollout.md)
